@@ -1,0 +1,90 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f8f8f8; 
+}
+
+.cabeçalho {
+    background-color: #808080; 
+    color: white; 
+    padding-top: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+    border-bottom: 5px solid #b6b4b6; 
+}
+
+.cabeçalho img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 10%;
+    margin: 0 auto 10px;
+}
+.cabeçalho h1 {
+    margin: 0 0 15px 0; 
+    font-size: 2em;
+}
+
+.menu-botões {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+
+.menu-botões a {
+    color: black;
+    background-color: white;
+    padding: 8px 15px;
+    margin: 0 5px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.menu-botões a:hover {
+    background-color: #b6b4b6;
+    color: black;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: white;
+    border-bottom: 2px solid #000000;
+}
+
+
+section h2 {
+    color: black;
+    font-size: 1.5em;
+    padding-bottom: 5px;
+}
+
+
+#alimentação ol {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+#dados table {
+    width: 100%;
+    border-collapse: collapse; 
+}
+
+#dados td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+#dados tr td{
+    font-weight: bold;
+    width: 30%; 
+    background-color: #f4f4f4; 
+}
+
+#personalidade{
+    line-height: 1.6;
+}
+
+
